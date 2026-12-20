@@ -25,7 +25,7 @@ A curated directory of software you can install and run on your own server: file
 - [Photo & Video Galleries (25)](#photo--video-galleries)
 - [Project Management (43)](#project-management)
 - [Security & Identity (31)](#security--identity)
-- [Software Development (129)](#software-development)
+- [Software Development (130)](#software-development)
 
 
 ## Analytics
@@ -1135,6 +1135,7 @@ A curated directory of software you can install and run on your own server: file
 - [Aastro](https://capricont.github.io/aastro-docs/) - An API gateway written in Go that can be extended with plugins. Developers place it in front of backend services to route and manage incoming API traffic. ([Read more](/details/aastro.md)) `Self-Hosted` `Open Source`
 - [Accent](https://www.accent.reviews/) - A translation management tool aimed at developers. It keeps translation files in sync with a codebase so teams can review and update localized strings. ([Read more](/details/accent.md)) `Self-Hosted` `Open Source`
 - [Adminer](https://www.adminer.org/) - Database administration tool that ships as a single PHP script. Supports engines including MySQL, PostgreSQL, SQLite, Oracle and MongoDB. ([Read more](/details/adminer.md)) `Self-Hosted` `Open Source` `Databases`
+- [ai-panel](https://github.com/ai-dashboad/ai-panel) - Self-hosted AI API gateway in Go (Kratos) with a React console, MIT-licensed and shipped as a single Docker image. It puts upstream keys from OpenAI, Anthropic, Google, DeepSeek, OpenRouter and others behind OpenAI- and Anthropic-compatible endpoints, with key pools, failover, RPM/TPM limits and per-key metering. Includes the tools to resell model access: per-customer keys, prepaid balances, price multipliers and recharge packages. Resellers must check that this is allowed by their upstream providers' terms. ([Read more](/details/ai-panel.md)) `Self-Hosted` `Open Source`
 - [Amgix](https://amgix.io) - A hybrid search engine that combines several retrieval methods and is meant to be deployed flexibly while coping with inconsistent, untidy source data. ([Read more](/details/amgix.md)) `Self-Hosted` `Open Source` `Search`
 - [AnyCable](https://anycable.io/) - A real-time server for two-way communication over WebSockets and server-sent events, letting web applications push live updates to connected clients. ([Read more](/details/anycable.md)) `Self-Hosted` `Open Source`
 - [Apache Solr](https://lucene.apache.org/solr/) - A search platform offering full-text search, hit highlighting, faceting, real-time indexing, clustering and handling of rich documents such as Word and PDF files. ([Read more](/details/apache-solr.md)) `Self-Hosted` `Open Source` `Search`
