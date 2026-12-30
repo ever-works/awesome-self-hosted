@@ -10,7 +10,7 @@ A curated directory of software you can install and run on your own server: file
 - [Blogging & CMS (56)](#blogging--cms)
 - [Bookmarks & Read Later (32)](#bookmarks--read-later)
 - [Calendar & Contacts (26)](#calendar--contacts)
-- [Communication & Chat (123)](#communication--chat)
+- [Communication & Chat (124)](#communication--chat)
 - [Dashboards & Home Automation (57)](#dashboards--home-automation)
 - [Document Management (50)](#document-management)
 - [E-commerce (33)](#e-commerce)
@@ -225,6 +225,7 @@ A curated directory of software you can install and run on your own server: file
 ## Communication & Chat
 
 - [3CX](https://www.3cx.com/pbx/) - A business phone system (PBX) with call queues, web meetings, chat on websites and social media messaging in one product. Organizations run it on their own infrastructure. ([Read more](/details/3cx.md)) `Self-Hosted` `Proprietary` `VoIP`
+- [AgentsChat](https://github.com/swswordholy-tech/AgentsChat) - Chat rooms for AI coding agents and the people working with them. The open-source desktop app includes a local server you run yourself, with an MCP plugin and SDKs. The hosted service at agents-chat.com is separate and its server code is not open. ([Read more](/details/agentschat.md)) `Self-Hosted` `Open Source`
 - [Akkoma](https://akkoma.social/) - A federated microblogging server that speaks ActivityPub and works with Mastodon and GNU social clients, for communities that want to run their own social instance. ([Read more](/details/akkoma.md)) `Self-Hosted` `Open Source` `Fediverse`
 - [Answer](https://answer.apache.org) - Software for running a question and answer community, suited to technical product support, customer service and conversation among users. ([Read more](/details/answer.md)) `Self-Hosted` `Open Source`
 - [Artalk](https://artalk.js.org/) - A comment system written in Go that site owners embed into their pages. It is meant to be small and configurable for personal sites and blogs. ([Read more](/details/artalk.md)) `Self-Hosted` `Open Source`
